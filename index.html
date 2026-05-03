@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Multi-step form</title>
+
+  <style>
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .box {
+      display: flex;
+      width: 860px;
+      height: 520px;
+      border: 2px solid black;
+      border-radius: 10px;
+      padding: 20px;
+      gap: 50px;
+      position: relative;
+    }
+
+    .sidebar {
+      background-image: url(./assets/images/bg-sidebar-desktop.svg);
+      padding: 20px;
+      height: 480px;
+      width: 230px;
+      border-radius: 10px;
+      color: white;
+      text-transform: uppercase;
+      font-family: sans-serif;
+    }
+
+    input {
+      width: 450px;
+      height: 40px;
+      border-radius: 10px;
+      padding-left: 10px;
+    }
+
+    .step-1 {
+      display: flex;
+      flex-direction: column;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="box">
+      <div class="sidebar">
+        <span>Step 1</span>
+        <p>Your info</p>
+        <span>Step 2</span>
+        <p>Select plan</p>
+        <span>Step 3</span>
+        <p>Add-ons</p>
+        <span>Step 4</span>
+        <p>Summary</p>
+      </div>
+      <div class="step-1">
+        <div class="pers">
+          <h1>Personal info</h1>
+          <p style="opacity: 50%;">Please provide your name, email address, and phone number.</p>
+        </div>
+        <p>Name</p>
+        <input type="text" placeholder="e.g. Stephen King">
+
+        <p>Email Address</p>
+        <input type="text" placeholder="e.g. stephenking@lorem.com">
+
+        <p>Phone Number</p>
+        <input type="text" placeholder="e.g. +1 234 567 890">
+
+        <button class="next" style="width: 100px;
+        height: 40px;
+        background-color: rgb(0, 0, 81);
+        border: none;
+        border-radius: 10px;
+        color: white; position: absolute; top: 460px; left: 710px;"><a href="indexx.html"
+            style="color: white; text-decoration: none;">Next Step</a></button>
+      </div>
+    </div>
+  </div>
+
+</body>
+
+</html>
